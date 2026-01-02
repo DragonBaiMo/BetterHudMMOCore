@@ -4,6 +4,7 @@ import io.lumine.mythic.lib.api.item.NBTItem;
 import io.lumine.mythic.lib.skill.handler.SkillHandler;
 import io.lumine.mythic.lib.skill.trigger.TriggerType;
 import kr.toxicity.hud.addon.mmocore.BetterHudMMOCore;
+import kr.toxicity.hud.addon.mmocore.model.SkillSlotEntry;
 import kr.toxicity.hud.api.popup.Popup;
 import net.Indyuce.mmoitems.ItemStats;
 import net.Indyuce.mmoitems.MMOItems;
@@ -17,6 +18,10 @@ import java.util.*;
 
 import static io.lumine.mythic.lib.skill.trigger.TriggerType.*;
 
+/**
+ * MMOItems 兼容层实现。
+ * 从主手武器获取技能列表。
+ */
 public class MMOItemsCompatibility implements Compatibility {
     private int i = 0;
     private final Map<TriggerType, Integer> typeIntegerMap = new HashMap<>();
@@ -38,22 +43,29 @@ public class MMOItemsCompatibility implements Compatibility {
     }
 
     @Override
-    public void apply(@NotNull Player player, @NotNull Map<Integer, Popup> popupMap) {
-        if (!BetterHudMMOCore.getInstance().getConfigManager().isEnableMMOItems()) return;
+    public @NotNull List<SkillSlotEntry> getSkillEntries(@NotNull Player player) {
+        var result = new ArrayList<SkillSlotEntry>();
+        if (!BetterHudMMOCore.getInstance().getConfigManager().isEnableMMOItems()) return result;
+
         var configPopup = BetterHudMMOCore.getInstance()
                 .getConfigManager()
                 .getSkillPopupMap();
         var weaponMap = BetterHudMMOCore.getInstance()
                 .getConfigManager()
                 .getWeaponSkillIndexMap();
-        var i = 0;
+
+        // 武器技能使用虚拟槽位 (从 100 开始，避免与 MMOCore 槽位冲突)
+        int virtualSlot = 100;
         for (ComparableSkill ability : getSkillFromItem(player.getInventory().getItemInMainHand())) {
             var popup = configPopup.get(ability.handler.getId());
             if (popup != null) {
-                popupMap.put(weaponMap.getOrDefault(i, i) + i, popup);
+                int mappedSlot = weaponMap.getOrDefault(virtualSlot - 100, virtualSlot - 100) + 100;
+                result.add(new SkillSlotEntry(mappedSlot, ability.handler.getId(), popup));
             }
-            i++;
+            virtualSlot++;
         }
+
+        return result;
     }
 
     @NotNull

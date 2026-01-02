@@ -1,0 +1,275 @@
+# NOTE: This file is intentionally disabled.
+# Numbers/keys are now rendered via popup overlay layout 'skill_slot_overlay' using [popup_key].
+# Keeping these layout IDs to avoid 'layout not found' errors if referenced by hud.yml.
+
+cast_keyz:
+  images:
+    1:
+      name: keyz
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_keyx:
+  images:
+    1:
+      name: keyx
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_keyc:
+  images:
+    1:
+      name: keyc
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_keyv:
+  images:
+    1:
+      name: keyv
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_keyshiftz:
+  images:
+    1:
+      name: keyshiftz
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_keyshiftx:
+  images:
+    1:
+      name: keyshiftx
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_keyshiftc:
+  images:
+    1:
+      name: keyshiftc
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_keyshiftv:
+  images:
+    1:
+      name: keyshiftv
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_number_1:
+  images:
+    1:
+      name: slot1
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_number_2:
+  images:
+    1:
+      name: slot2
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_number_3:
+  images:
+    1:
+      name: slot3
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_number_4:
+  images:
+    1:
+      name: slot4
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_number_5:
+  images:
+    1:
+      name: slot5
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_number_6:
+  images:
+    1:
+      name: slot6
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_number_7:
+  images:
+    1:
+      name: slot7
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_number_8:
+  images:
+    1:
+      name: slot8
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='
+
+cast_number_9:
+  images:
+    1:
+      name: slot9
+      x: 0
+      y: 0
+      conditions:
+        1:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '=='
+        2:
+          first: mmocore_is_casting_mode
+          second: true
+          operation: '!='

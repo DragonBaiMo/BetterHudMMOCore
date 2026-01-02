@@ -1,0 +1,5102 @@
+mmocore_fbgz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: fbgz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:FBGZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: fbgz_cooldown
+      scale: 1.25
+      x: -1
+      y: -2
+      layer: 1
+mmocore_fbsy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: fbsy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:FBSY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: fbsy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_jfp:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: jfp
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:JFP
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: jfp_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_lkz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: lkz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:LKZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: lkz_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_mtfj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: mtfj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:MTFJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: mtfj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sfz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sfz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SFZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sfz_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_ty:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: ty
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:TY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: ty_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_wxfy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: wxfy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:WXFY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: wxfy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_ayqx:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: ayqx
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:AYQX
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: ayqx_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_jygy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: jygy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:JYGY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: jygy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_jyzt:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: jyzt
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:JYZT
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: jyzt_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_szzk:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: szzk
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SZZK
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: szzk_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_xjay:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: xjay
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:XJAY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: xjay_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_xkgm:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: xkgm
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:XKGM
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: xkgm_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_ybgd:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: ybgd
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:YBGD
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: ybgd_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_yyzj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: yyzj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:YYZJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: yyzj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_yygl:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: yygl
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:YYGL
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: yygl_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_blyj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: blyj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:BLYJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: blyj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_gyzh:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: gyzh
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:GYZH
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: gyzh_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_hj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: hj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:HJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: hj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_hnqy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: hnqy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:HNQY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: hnqy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_rh:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: rh
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:RH
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: rh_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sb:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sb
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SB
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sb_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_xbjx:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: xbjx
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:XBJX
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: xbjx_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_xwyz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: xwyz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:XZYZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: xwyz_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_flbj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: flbj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:FLBJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: flbj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_gl:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: gl
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:GL
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: gl_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_gmjp:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: gmjp
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:GMJP
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: gmjp_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_jmbs:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: jmbs
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:JMBS
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: jmbs_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_lwdtx:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: lwdtx
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:LWDTX
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: lwdtx_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_mmzs:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: mmzs
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:MMZS
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: mmzs_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_qzzsf:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: qzzsf
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:NWHLWEQ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: qzzsf_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sgzm:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sgzm
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SGZY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sgzm_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_tjse:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: tjse
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:GHTZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: tjse_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_tlp:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: tlp
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:TLP
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: tlp_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_cdcp:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: cdcp
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:CDCP
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: cdcp_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_dhmb:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: dhmb
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:DHMB
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: dhmb_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_lgjd:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: lgjd
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:LGJD
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: lgjd_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_lshg:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: lshg
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:LSHG
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: lshg_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_stzj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: stzj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:STZJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: stzj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sbcc:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sbcc
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SBCC
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sbcc_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_yl:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: yl
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:YL
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: yl_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_zzdll:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: zzdll
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:ZZDLL
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: zzdll_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_cyz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: cyz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:CYZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: cyz_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_lyz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: lyz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:LYZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: lyz_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_pyz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: pyz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:PYZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: pyz_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_qjqr:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: qjqr
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:QJQR
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: qjqr_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_srcj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: srcj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SRCJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: srcj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_zkz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: zkz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:ZKZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: zkz_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_zmzr:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: zmzr
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:ZMZR
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: zmzr_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_bjfd:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: bjfd
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:BXFD
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: bjfd_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_cbsh:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: cbsh
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:CBSH
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: cbsh_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_fxhd:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: fxhd
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:FXHD
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: fxhd_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_hxcj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: hxcj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:HXCJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: hxcj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_qkzk:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: qkzk
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:QKZK
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: qkzk_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_xldj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: xldj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:XLDJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: xldj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_cjly:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: cjly
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:CJLY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: cjly_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sbhm:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sbhm
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SBHM
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sbhm_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sxqx:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sxqx
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SXQX
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sxqx_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sc:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sc
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SC
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sc_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_ylss:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: ylss
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:YLSS
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: ylss_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_zeyj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: zeyj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:ZEYJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: zeyj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_cbsj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: cbsj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:CBSJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: cbsj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_gyzk:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: gyzk
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:GYZK
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: gyzk_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_msyy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: msyy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:YY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: msyy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_ylzw:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: ylzw
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:YLZW
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: ylzw_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_ylzp:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: ylzp
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:YLZP
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: ylzp_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_yrfx:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: yrfx
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:YRFX
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: yrfx_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_hszf:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: hszf
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:HSZF
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: hszf_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_msddlf:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: msddlf
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:MSDQDF
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: msddlf_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_oetszq:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: oetszq
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:OETSZQ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: oetszq_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sxkq:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sxkq
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SXQK
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sxkq_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sxzs:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sxzs
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SXZS
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sxzs_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_tzxz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: tzxz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:TZXZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: tzxz_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_bxj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: bxj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:BXJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: bxj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_flcx:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: flcx
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:FLCX
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: flcx_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_flhd:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: flhd
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:FLHD
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: flhd_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_mhhs:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: mhhs
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:MHHS
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: mhhs_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_msss:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: msss
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:MSSS
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: msss_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_slxj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: slxj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SLXJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: slxj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_zaqs:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: zaqs
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:ZAQS
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: zaqs_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_dfgn:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: dfgn
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:DFGN
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: dfgn_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_j:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: j
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:J
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: j_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_qxzy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: qxzy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:QXZY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: qxzy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sspz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sspz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SSPZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sspz_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sxcy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sxcy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SXCY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sxcy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_tzzw:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: tzzw
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:TZZW
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: tzzw_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_ygdtx:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: ygdtx
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:YGDTX
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: ygdtx_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_zcxy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: zcxy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:ZCXY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: zcxy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_msqh:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: msqh
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:MSQH
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: msqh_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_djrm:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: djrm
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:DJRM
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: djrm_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_lx:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: lx
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:LX
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: lx_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_tszy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: tszy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:TSZY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: tszy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_shs:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: shs
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SHS
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: shs_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_lhy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: lhy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:LHY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: lhy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sqzsy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sqzsy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SQZSY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sqzsy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_fsszj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: fsszj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:FSSZJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: fsszj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_slcl:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: slcl
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SLCL
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: slcl_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_sldz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: sldz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SLDZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: sldz_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_slyz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: slyz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: 'mmocore_required_stamina_skill:SLYZ '
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: slyz_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_slyl:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: slyl
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SLYL
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: slyl_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_qzxj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: qzxj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:QZXJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: qzxj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_slss:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: slss
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SLSS
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: slss_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_slky:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: slky
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SLKY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: slky_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_lszljzq:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: lszljzq
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:LSZLJZQ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: lszljzq_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_lszll:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: lszll
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:LSZLL
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: lszll_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_lszdcfb:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: lszdcfb
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:LSZDCFB
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: lszdcfb_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_lsznljx:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: lsznljx
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:LSZNLJX
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: lsznljx_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_bdqsd:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: bdqsd
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:BDQSD
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: bdqsd_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_cgj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: cgj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:CGJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: cgj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_nmqyd:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: nmqyd
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:NMQYD
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: nmqyd_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_nlfx:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: nlfx
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:NLFX
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: nlfx_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_pjcy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: pjcy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:PJCY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: pjcy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_qdgj:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: qdgj
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:QDGJ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: qdgj_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_zsfg:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: zsfg
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:ZSFG
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: zsfg_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_zlqyd:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: zlqyd
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:ZLQYD
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: zlqyd_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_syz_syzy:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: syz_syzy
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SYZ_SYZY
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: syz_syzy_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_syz_alqx:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: syz_alqx
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SYZ_ALQX
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: syz_alqx_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_syz_hyxf:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: syz_hyxf
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SYZ_HYXF
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: syz_hyxf_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_syz_hybf:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: syz_hybf
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SYZ_HYBF
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: syz_hybf_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_syz_hmzz:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: syz_hmzz
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:SYZ_HMZZ
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: syz_hmzz_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_yy1:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: yy1
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:YY1
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: yy1_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_blhzx:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: blhzx
+      scale: 0.64
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:BLHZX
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: blhzx_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+      layer: 1
+mmocore_fireball:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: fireball
+      scale: 1.25
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:FIREBALL
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: fireball_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+mmocore_ice_spikes:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: ice_spikes
+      scale: 1.25
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:ICE_SPIKES
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: ice_spikes_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+mmocore_warp:
+  images:
+    1:
+      name: skill_background
+      scale: 1.25
+      x: -2
+      y: -2
+    2:
+      name: warp
+      scale: 1.25
+    3:
+      name: out_of_mana
+      scale: 1.25
+      x: -2
+      y: -2
+      conditions:
+        1:
+          first: mmocore_required_stamina_skill:WARP
+          second: mmocore_stamina
+          operation: '>'
+    4:
+      name: warp_cooldown
+      scale: 1.25
+      x: -2
+      y: -2
+cast_slot_overlay_keys:
+  images:
+    1:
+      name: keyz
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 1
+          operation: ==
+    2:
+      name: keyz
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 2
+          operation: ==
+    3:
+      name: keyx
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 2
+          operation: ==
+    4:
+      name: keyx
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 3
+          operation: ==
+    5:
+      name: keyc
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 3
+          operation: ==
+    6:
+      name: keyz
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 3
+          operation: ==
+    7:
+      name: keyx
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 4
+          operation: ==
+    8:
+      name: keyc
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 4
+          operation: ==
+    9:
+      name: keyz
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 4
+          operation: ==
+    10:
+      name: keyv
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 4
+          operation: ==
+    11:
+      name: keyc
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+    12:
+      name: keyv
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+    13:
+      name: keyx
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+    14:
+      name: keyshiftz
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+    15:
+      name: keyz
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 5
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+    16:
+      name: keyc
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+    17:
+      name: keyv
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+    18:
+      name: keyx
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+    19:
+      name: keyshiftz
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+    20:
+      name: keyz
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 5
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+    21:
+      name: keyshiftx
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 6
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+    22:
+      name: keyv
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+    23:
+      name: keyshiftz
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+    24:
+      name: keyc
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+    25:
+      name: keyshiftx
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+    26:
+      name: keyx
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 5
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+    27:
+      name: keyshiftc
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 6
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+    28:
+      name: keyz
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 7
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+    29:
+      name: keyv
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+    30:
+      name: keyshiftz
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+    31:
+      name: keyc
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+    32:
+      name: keyshiftx
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+    33:
+      name: keyx
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 5
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+    34:
+      name: keyshiftc
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 6
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+    35:
+      name: keyz
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 7
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+    36:
+      name: keyshiftv
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 8
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+  conditions:
+    1:
+      first: mmocore_is_casting_mode
+      second: true
+      operation: '!='
+cast_slot_overlay_numbers:
+  images:
+    1:
+      name: slot1
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 1
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: '>='
+    2:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 1
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 0
+          operation: <=
+    3:
+      name: slot1
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 2
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: '>='
+    4:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 2
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 0
+          operation: <=
+    5:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 2
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: '>='
+    6:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 2
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: <=
+    7:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 3
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: '>='
+    8:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 3
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: <=
+    9:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 3
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 3
+          operation: '>='
+    10:
+      name: slot4
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 3
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: <=
+    11:
+      name: slot1
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 3
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: '>='
+    12:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 3
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 0
+          operation: <=
+    13:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 4
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: '>='
+    14:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 4
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: <=
+    15:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 4
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 3
+          operation: '>='
+    16:
+      name: slot4
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 4
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: <=
+    17:
+      name: slot1
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 4
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: '>='
+    18:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 4
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 0
+          operation: <=
+    19:
+      name: slot4
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 4
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 4
+          operation: '>='
+    20:
+      name: slot5
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 4
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 3
+          operation: <=
+    21:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 3
+          operation: '>='
+    22:
+      name: slot4
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: <=
+    23:
+      name: slot4
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 4
+          operation: '>='
+    24:
+      name: slot5
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 3
+          operation: <=
+    25:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: '>='
+    26:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: <=
+    27:
+      name: slot5
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 5
+          operation: '>='
+    28:
+      name: slot6
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 4
+          operation: <=
+    29:
+      name: slot1
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 5
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: '>='
+    30:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 5
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 5
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 0
+          operation: <=
+    31:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 3
+          operation: '>='
+    32:
+      name: slot4
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: <=
+    33:
+      name: slot4
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 4
+          operation: '>='
+    34:
+      name: slot5
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 3
+          operation: <=
+    35:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: '>='
+    36:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: <=
+    37:
+      name: slot5
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 5
+          operation: '>='
+    38:
+      name: slot6
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 4
+          operation: <=
+    39:
+      name: slot1
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 5
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: '>='
+    40:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 5
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 0
+          operation: <=
+    41:
+      name: slot6
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 6
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 6
+          operation: '>='
+    42:
+      name: slot7
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 6
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 6
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 5
+          operation: <=
+    43:
+      name: slot4
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 4
+          operation: '>='
+    44:
+      name: slot5
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 3
+          operation: <=
+    45:
+      name: slot5
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 5
+          operation: '>='
+    46:
+      name: slot6
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 4
+          operation: <=
+    47:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 3
+          operation: '>='
+    48:
+      name: slot4
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: <=
+    49:
+      name: slot6
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 6
+          operation: '>='
+    50:
+      name: slot7
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 5
+          operation: <=
+    51:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 5
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: '>='
+    52:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 5
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: <=
+    53:
+      name: slot7
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 6
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 7
+          operation: '>='
+    54:
+      name: slot8
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 6
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 6
+          operation: <=
+    55:
+      name: slot1
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 7
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: '>='
+    56:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 7
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 7
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 0
+          operation: <=
+    57:
+      name: slot4
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 4
+          operation: '>='
+    58:
+      name: slot5
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 1
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 3
+          operation: <=
+    59:
+      name: slot5
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 5
+          operation: '>='
+    60:
+      name: slot6
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 2
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 4
+          operation: <=
+    61:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 3
+          operation: '>='
+    62:
+      name: slot4
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 3
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: <=
+    63:
+      name: slot6
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 6
+          operation: '>='
+    64:
+      name: slot7
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 4
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 5
+          operation: <=
+    65:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 5
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 2
+          operation: '>='
+    66:
+      name: slot3
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 5
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: <=
+    67:
+      name: slot7
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 6
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 7
+          operation: '>='
+    68:
+      name: slot8
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 6
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 6
+          operation: <=
+    69:
+      name: slot1
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 7
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 1
+          operation: '>='
+    70:
+      name: slot2
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 7
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 0
+          operation: <=
+    71:
+      name: slot8
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 8
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 8
+          operation: '>='
+    72:
+      name: slot9
+      x: 0
+      y: 24
+      conditions:
+        1:
+          first: popup-index
+          second: 8
+          operation: ==
+        2:
+          first: (number)papi:javascript_slots_bounded
+          second: 8
+          operation: ==
+        3:
+          first: hotbar_slot
+          second: 7
+          operation: <=
+  conditions:
+    1:
+      first: mmocore_is_casting_mode
+      second: true
+      operation: ==

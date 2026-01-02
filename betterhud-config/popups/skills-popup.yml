@@ -1,0 +1,2268 @@
+mmocore_fbgz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_fbgz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_fbsy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_fbsy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_jfp:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_jfp
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_lkz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_lkz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_mtfj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_mtfj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sfz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sfz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_ty:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_ty
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_wxfy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_wxfy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_ayqx:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_ayqx
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_jygy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_jygy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_jyzt:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_jyzt
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_szzk:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_szzk
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_xjay:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_xjay
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_xkgm:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_xkgm
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_ybgd:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_ybgd
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_yyzj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_yyzj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_yygl:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_yygl
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_blyj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_blyj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_gyzh:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_gyzh
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_hj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_hj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_hnqy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_hnqy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_rh:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_rh
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sb:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sb
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_xbjx:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_xbjx
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_xwyz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_xwyz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_flbj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_flbj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_gl:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_gl
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_gmjp:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_gmjp
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_jmbs:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_jmbs
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_lwdtx:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_lwdtx
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_mmzs:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_mmzs
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_qzzsf:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_qzzsf
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sgzm:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sgzm
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_tjse:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_tjse
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_tlp:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_tlp
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_cdcp:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_cdcp
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_dhmb:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_dhmb
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_lgjd:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_lgjd
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_lshg:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_lshg
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_stzj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_stzj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sbcc:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sbcc
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_yl:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_yl
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_zzdll:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_zzdll
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_djrm:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_djrm
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_cyz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_cyz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_lyz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_lyz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_pyz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_pyz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_qjqr:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_qjqr
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_srcj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_srcj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_zkz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_zkz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_zmzr:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_zmzr
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_bjfd:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_bjfd
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_cbsh:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_cbsh
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_fxhd:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_fxhd
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_hxcj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_hxcj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_qkzk:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_qkzk
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_xldj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_xldj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_cjly:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_cjly
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sbhm:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sbhm
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sxqx:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sxqx
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sc:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sc
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_ylss:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_ylss
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_zeyj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_zeyj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_cbsj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_cbsj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_gyzk:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_gyzk
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_msyy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_msyy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_ylzw:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_ylzw
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_ylzp:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_ylzp
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_yrfx:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_yrfx
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_hszf:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_hszf
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_msddlf:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_msddlf
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_oetszq:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_oetszq
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sxkq:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sxkq
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sxzs:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sxzs
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_tzxz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_tzxz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_msqh:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_msqh
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_dfgn:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_dfgn
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_j:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_j
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_qxzy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_qxzy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sspz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sspz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sxcy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sxcy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_tzzw:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_tzzw
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_ygdtx:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_ygdtx
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_zcxy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_zcxy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_bxj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_bxj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_flcx:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_flcx
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_flhd:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_flhd
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_mhhs:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_mhhs
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_msss:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_msss
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_slxj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_slxj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_zaqs:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_zaqs
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_lx:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_lx
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_tszy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_tszy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_shs:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_shs
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_lhy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_lhy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sqzsy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sqzsy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_fsszj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_fsszj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_slcl:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_slcl
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_sldz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_sldz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_slyz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_slyz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_slyl:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_slyl
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_qzxj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_qzxj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_slss:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_slss
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_slky:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_slky
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_lszljzq:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_lszljzq
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_lszll:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_lszll
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_lszdcfb:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_lszdcfb
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_lsznljx:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_lsznljx
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_bdqsd:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_bdqsd
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_cgj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_cgj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_nmqyd:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_nmqyd
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_nlfx:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_nlfx
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_pjcy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_pjcy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_qdgj:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_qdgj
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_zsfg:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_zsfg
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_zlqyd:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_zlqyd
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_syz_syzy:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_syz_syzy
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_syz_alqx:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_syz_alqx
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_syz_hyxf:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_syz_hyxf
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_syz_hybf:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_syz_hybf
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_syz_hmzz:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_syz_hmzz
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_yy1:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_yy1
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_blhzx:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_blhzx
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_fireball:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_fireball
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_ice_spikes:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_ice_spikes
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
+mmocore_warp:
+  x: 50
+  y: 100
+  group: mmocore_skill
+  key-mapping: true
+  unique: false
+  move:
+    duration: 17
+    pixel:
+      x-equation: 34*(t - (total + 1)/2)
+      y-equation: '-94'
+  layouts:
+    '1':
+      name: mmocore_warp
+    '2':
+      name: skill_slot_overlay
+      x: 0
+      y: 0
