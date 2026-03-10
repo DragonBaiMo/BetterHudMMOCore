@@ -19,7 +19,7 @@ import static kr.toxicity.hud.addon.mmocore.util.PluginUtil.*;
 
 /**
  * 玩家技能 HUD 管理器。
- * 支持同一技能绑定到多个槽位、hotbar 屏蔽、防抖更新。
+ * 支持同一技能绑定到多个槽位、数字跳号、防抖更新。
  */
 @RequiredArgsConstructor
 public final class SkillPlayer {
@@ -37,6 +37,12 @@ public final class SkillPlayer {
      * 当前用于显示计算的主手槽位（施法模式下有效，否则为 -1）。
      */
     private volatile int currentHeldSlot = -1;
+
+    /**
+     * 最新待刷新的参数（用于防抖合并）。
+     */
+    private volatile List<SkillSlotEntry> latestEntries = Collections.emptyList();
+    private volatile int latestHeldSlot = -1;
 
     /**
      * 防抖标记：是否有待处理的刷新任务。
@@ -68,8 +74,10 @@ public final class SkillPlayer {
 
         // 检查是否需要刷新（技能绑定变化 或 主手槽位变化）
         if (!entriesEquals(currentEntries, allEntries) || currentHeldSlot != heldSlot) {
-            currentHeldSlot = heldSlot;
-            scheduleRefresh(allEntries, heldSlot);
+            // 保存最新参数，供防抖后使用
+            latestEntries = allEntries;
+            latestHeldSlot = heldSlot;
+            scheduleRefresh();
         } else {
             slotUpdaters.values().forEach(PopupUpdater::update);
         }
@@ -77,17 +85,15 @@ public final class SkillPlayer {
 
     /**
      * 调度防抖刷新。
-     * 同一玩家在短时间内多次变更只执行一次刷新。
-     *
-     * @param newEntries 新的技能槽位条目列表
-     * @param heldSlot   当前主手槽位（用于数字跳号），-1 表示不跳号
+     * 使用最新的参数，合并短时间内的多次变更。
      */
-    private void scheduleRefresh(@NotNull List<SkillSlotEntry> newEntries, int heldSlot) {
+    private void scheduleRefresh() {
         if (pendingRefresh.compareAndSet(false, true)) {
-            // 延迟 1 tick 执行刷新，合并短时间内的多次变更
-            taskLater(1, () -> {
+            // 延迟 2 ticks 执行刷新，合并短时间内的多次变更
+            taskLater(2, () -> {
                 pendingRefresh.set(false);
-                doRefresh(newEntries, heldSlot);
+                // 使用最新的参数
+                doRefresh(latestEntries, latestHeldSlot);
             });
         }
     }
@@ -99,16 +105,18 @@ public final class SkillPlayer {
      * @param heldSlot   当前主手槽位（用于数字跳号），-1 表示不跳号
      */
     private void doRefresh(@NotNull List<SkillSlotEntry> newEntries, int heldSlot) {
-        // 先清除旧的 popup
-        clear();
+        // 保存旧的 updaters，稍后移除
+        var oldUpdaters = new ArrayList<>(slotUpdaters.values());
+        slotUpdaters.clear();
 
-        // 更新当前条目
+        // 更新当前状态
         currentEntries = newEntries;
+        currentHeldSlot = heldSlot;
 
         var configManager = BetterHudMMOCore.getInstance().getConfigManager();
         var applyIndex = configManager.isApplyIndex();
 
-        // 按当前顺序显示新的 popup
+        // 先创建新的 popup
         int displayIndex = 0;
         for (SkillSlotEntry entry : newEntries) {
             // 计算显示数字：如果 slot >= 主手槽，数字+1（跳过主手槽位号）
@@ -128,6 +136,11 @@ public final class SkillPlayer {
                 slotUpdaters.put(entry.slot(), updater);
                 displayIndex++;
             }
+        }
+
+        // 然后移除旧的 popup（减少闪烁）
+        for (var updater : oldUpdaters) {
+            updater.remove();
         }
     }
 
